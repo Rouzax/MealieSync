@@ -391,6 +391,21 @@
       "label": "Légumes"
     },
     {
+      "id": "215d9122-7a7b-425f-baa4-ba48d9c356bc",
+      "name": "cime di rapa",
+      "pluralName": "cime di rapa",
+      "description": "Légume-feuille italien à petits bourgeons, amer; avec les pâtes.",
+      "aliases": [
+        {
+          "name": "rapini"
+        },
+        {
+          "name": "broccoli-rave"
+        }
+      ],
+      "label": "Légumes"
+    },
+    {
       "id": "98bb5d2a-79aa-4514-afb1-4361438cb071",
       "name": "concombre",
       "pluralName": "concombres",

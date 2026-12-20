@@ -703,6 +703,18 @@
       "label": "Kaas"
     },
     {
+      "id": "33ac3ae8-0a8d-4bbc-a67f-4f36f885758d",
+      "name": "ricotta salata",
+      "pluralName": "ricotta salata",
+      "description": "Stevige, gezouten schapenricotta; geraspt over pasta.",
+      "aliases": [
+        {
+          "name": "gezouten ricotta"
+        }
+      ],
+      "label": "Kaas"
+    },
+    {
       "id": "f60c3717-a13f-4245-a925-293431510439",
       "name": "roomkaas",
       "pluralName": "roomkaas",

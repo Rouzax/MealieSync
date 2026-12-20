@@ -339,6 +339,21 @@
       "label": "Groente"
     },
     {
+      "id": "215d9122-7a7b-425f-baa4-ba48d9c356bc",
+      "name": "cime di rapa",
+      "pluralName": "cime di rapa",
+      "description": "Italiaanse bladgroente met kleine knopjes, licht bitter; bij pasta.",
+      "aliases": [
+        {
+          "name": "rapini"
+        },
+        {
+          "name": "broccoli rabe"
+        }
+      ],
+      "label": "Groente"
+    },
+    {
       "id": "a2ce1ce7-578f-4466-a010-6e4623e3799e",
       "name": "courgette",
       "pluralName": "courgettes",

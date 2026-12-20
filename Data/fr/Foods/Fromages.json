@@ -744,6 +744,18 @@
       "label": "Fromages"
     },
     {
+      "id": "33ac3ae8-0a8d-4bbc-a67f-4f36f885758d",
+      "name": "ricotta salata",
+      "pluralName": "ricotta salata",
+      "description": "Ricotta de brebis salée et ferme; râpée sur les pâtes.",
+      "aliases": [
+        {
+          "name": "ricotta salée"
+        }
+      ],
+      "label": "Fromages"
+    },
+    {
       "id": "4dd44139-8f85-4371-959b-9f709f545d05",
       "name": "roquefort",
       "pluralName": "roquefort",
