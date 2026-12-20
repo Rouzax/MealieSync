@@ -531,7 +531,11 @@
       "name": "lichte basterdsuiker",
       "pluralName": "lichte basterdsuiker",
       "description": "Fijne lichtbruine suiker met stroop; voor koek en speculaas.",
-      "aliases": [],
+      "aliases": [
+        {
+          "name": "lichtbruine basterdsuiker"
+        }
+      ],
       "label": "Bakproducten"
     },
     {

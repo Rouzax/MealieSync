@@ -596,6 +596,27 @@
       "label": "Zoetwaren"
     },
     {
+      "id": "b9831f9f-03a9-43dd-bdc2-c9f32f75a1e5",
+      "name": "speculoos",
+      "pluralName": "speculoos",
+      "description": "Knapperig karamelkoekje met kaneel; voor bodems, desserts en traktaties.",
+      "aliases": [
+        {
+          "name": "speculoosje"
+        },
+        {
+          "name": "speculoosjes"
+        },
+        {
+          "name": "speculooskoekje"
+        },
+        {
+          "name": "speculooskoekjes"
+        }
+      ],
+      "label": "Zoetwaren"
+    },
+    {
       "id": "afbba353-fa8a-4ce5-a74a-7b395dd42088",
       "name": "speculoospasta",
       "pluralName": "speculoospasta",
@@ -606,6 +627,21 @@
         },
         {
           "name": "speculoos pasta"
+        }
+      ],
+      "label": "Zoetwaren"
+    },
+    {
+      "id": "0998ea4d-5037-4103-830f-db1ce208c112",
+      "name": "sprinkles",
+      "pluralName": "sprinkles",
+      "description": "Gekleurde suikerstrooisels; voor decoratie van gebak, koekjes en ijs.",
+      "aliases": [
+        {
+          "name": "suikerstrooisel"
+        },
+        {
+          "name": "strooisel"
         }
       ],
       "label": "Zoetwaren"

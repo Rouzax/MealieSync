@@ -625,6 +625,18 @@
       "label": "Confiseries"
     },
     {
+      "id": "b9831f9f-03a9-43dd-bdc2-c9f32f75a1e5",
+      "name": "spéculoos",
+      "pluralName": "spéculoos",
+      "description": "Biscuit croquant caramélisé à la cannelle; pour fonds de tarte et desserts.",
+      "aliases": [
+        {
+          "name": "speculoos"
+        }
+      ],
+      "label": "Confiseries"
+    },
+    {
       "id": "30d3fa01-1736-443f-b017-eebf1dbb5d1b",
       "name": "toffee",
       "pluralName": "toffees",
@@ -659,6 +671,21 @@
       "aliases": [
         {
           "name": "vermicelles fruits"
+        }
+      ],
+      "label": "Confiseries"
+    },
+    {
+      "id": "0998ea4d-5037-4103-830f-db1ce208c112",
+      "name": "vermicelles en sucre",
+      "pluralName": "vermicelles en sucre",
+      "description": "Petits décors en sucre colorés; pour décorer gâteaux, biscuits et glaces.",
+      "aliases": [
+        {
+          "name": "vermicelles colorés"
+        },
+        {
+          "name": "sprinkles"
         }
       ],
       "label": "Confiseries"
