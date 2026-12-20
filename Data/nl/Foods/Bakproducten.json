@@ -458,6 +458,21 @@
       "label": "Bakproducten"
     },
     {
+      "id": "163b5386-c017-441e-bb00-bd599aba5a77",
+      "name": "kersenvlaaivulling",
+      "pluralName": "kersenvlaaivulling",
+      "description": "Kersen in zoete gelei, uit blik of zelfgemaakt; op taart en vlaai.",
+      "aliases": [
+        {
+          "name": "kersen vlaaivulling"
+        },
+        {
+          "name": "kersenvlaaifruit"
+        }
+      ],
+      "label": "Bakproducten"
+    },
+    {
       "id": "d319409a-f17c-4ed7-8e93-129892dc5d91",
       "name": "kikkererwtenmeel",
       "pluralName": "kikkererwtenmeel",

@@ -445,6 +445,18 @@
       "label": "Produits de boulangerie"
     },
     {
+      "id": "163b5386-c017-441e-bb00-bd599aba5a77",
+      "name": "garniture aux cerises",
+      "pluralName": "garnitures aux cerises",
+      "description": "Cerises en gelée sucrée, en boîte ou maison; pour tartes.",
+      "aliases": [
+        {
+          "name": "garniture de cerises"
+        }
+      ],
+      "label": "Produits de boulangerie"
+    },
+    {
       "id": "61fc6c23-6b6a-4a13-9b28-aff55fb7a082",
       "name": "gélatine en feuilles",
       "pluralName": "gélatine en feuilles",
