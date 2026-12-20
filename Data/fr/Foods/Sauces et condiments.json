@@ -425,6 +425,21 @@
       "label": "Sauces et condiments"
     },
     {
+      "id": "6a2833a8-d381-4fda-952c-8ba6bdcc79a3",
+      "name": "pâte de piment thaïe",
+      "pluralName": "pâtes de piment thaïes",
+      "description": "Pâte de piments grillés, sucrée; pour tom yum et sautés.",
+      "aliases": [
+        {
+          "name": "nam prik pao"
+        },
+        {
+          "name": "thai chili paste"
+        }
+      ],
+      "label": "Sauces et condiments"
+    },
+    {
       "id": "d0c2c46f-7afb-43ad-b7ad-4a2bc2f4dffc",
       "name": "pâte de piment vert",
       "pluralName": "pâtes de piment vert",

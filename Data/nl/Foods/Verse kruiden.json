@@ -142,6 +142,24 @@
       "label": "Verse kruiden"
     },
     {
+      "id": "e3095391-1081-44a7-9674-3de568dd1631",
+      "name": "chinese bieslook [vers]",
+      "pluralName": "chinese bieslook [vers]",
+      "description": "Bieslook met knoflooksmaak; in roerbak, noedels en dumplings.",
+      "aliases": [
+        {
+          "name": "verse chinese bieslook"
+        },
+        {
+          "name": "knoflookbieslook"
+        },
+        {
+          "name": "garlic chives"
+        }
+      ],
+      "label": "Verse kruiden"
+    },
+    {
       "id": "e49a73bc-5315-43ed-8494-e48481100c1e",
       "name": "citroengras [vers]",
       "pluralName": "citroengras [vers]",
@@ -287,6 +305,27 @@
         },
         {
           "name": "vers tarragon"
+        }
+      ],
+      "label": "Verse kruiden"
+    },
+    {
+      "id": "978d606f-933a-44e4-bc4a-2d82abf19af8",
+      "name": "heilige basilicum [vers]",
+      "pluralName": "heilige basilicum [vers]",
+      "description": "Peperige Thaise basilicum; in roerbakgerechten zoals pad kra pao.",
+      "aliases": [
+        {
+          "name": "verse heilige basilicum"
+        },
+        {
+          "name": "heilige basilicum vers"
+        },
+        {
+          "name": "holy basil"
+        },
+        {
+          "name": "tulsi"
         }
       ],
       "label": "Verse kruiden"

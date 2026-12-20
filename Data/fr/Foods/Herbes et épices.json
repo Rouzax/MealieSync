@@ -979,6 +979,21 @@
       "label": "Herbes et épices"
     },
     {
+      "id": "8f62208d-599b-4bca-b40c-1e4475a8a972",
+      "name": "krachai",
+      "pluralName": "krachai",
+      "description": "Racine aromatique proche du gingembre; pour pâtes de curry thaï.",
+      "aliases": [
+        {
+          "name": "fingerroot"
+        },
+        {
+          "name": "grachai"
+        }
+      ],
+      "label": "Herbes et épices"
+    },
+    {
       "id": "ea0cc21e-92e9-4277-9a62-5d677a5b8666",
       "name": "laos [frais]",
       "pluralName": "laos [frais]",

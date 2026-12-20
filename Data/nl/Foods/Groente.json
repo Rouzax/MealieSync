@@ -525,6 +525,24 @@
       "label": "Groente"
     },
     {
+      "id": "6d4b37d0-c608-438c-b3a9-50d27acd02f9",
+      "name": "groene papaja",
+      "pluralName": "groene papaja's",
+      "description": "Onrijpe papaja, knapperig en neutraal; geraspt in salades.",
+      "aliases": [
+        {
+          "name": "groene papaya"
+        },
+        {
+          "name": "onrijpe papaja"
+        },
+        {
+          "name": "green papaya"
+        }
+      ],
+      "label": "Groente"
+    },
+    {
       "id": "db5d8e16-57a5-4c55-95d7-0e1fface546f",
       "name": "groene paprika",
       "pluralName": "groene paprika's",
@@ -1258,6 +1276,18 @@
         },
         {
           "name": "sojascheuten"
+        }
+      ],
+      "label": "Groente"
+    },
+    {
+      "id": "04fe35a4-2591-4c5f-80f5-cad708aa5a98",
+      "name": "thaise aubergine",
+      "pluralName": "thaise aubergines",
+      "description": "Kleine, ronde groene aubergine; in Thaise curry, kort gegaard.",
+      "aliases": [
+        {
+          "name": "thai eggplant"
         }
       ],
       "label": "Groente"

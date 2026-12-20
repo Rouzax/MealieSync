@@ -810,6 +810,24 @@
       "label": "Peulvruchten"
     },
     {
+      "id": "8409e2f6-d5e4-4dd8-b018-b01b5ee4c742",
+      "name": "urad dal",
+      "pluralName": "urad dal",
+      "description": "Zwarte peulvrucht, heel of gespleten; voor romige dal.",
+      "aliases": [
+        {
+          "name": "urdboon"
+        },
+        {
+          "name": "urdbonen"
+        },
+        {
+          "name": "black gram"
+        }
+      ],
+      "label": "Peulvruchten"
+    },
+    {
       "id": "e5844286-d8f2-4b12-9bef-89302d267bb0",
       "name": "vegetarische runderstukjes",
       "pluralName": "vegetarische runderstukjes",

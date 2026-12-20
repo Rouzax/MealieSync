@@ -91,6 +91,18 @@
       "label": "Légumes"
     },
     {
+      "id": "04fe35a4-2591-4c5f-80f5-cad708aa5a98",
+      "name": "aubergine thaïe",
+      "pluralName": "aubergines thaïes",
+      "description": "Petite aubergine ronde et verte; dans les currys thaïs.",
+      "aliases": [
+        {
+          "name": "thai eggplant"
+        }
+      ],
+      "label": "Légumes"
+    },
+    {
       "id": "9ac16eac-0373-443f-a4dd-cb142d7a574b",
       "name": "bette à carde",
       "pluralName": "bettes à carde",
@@ -823,6 +835,18 @@
         },
         {
           "name": "bok choy"
+        }
+      ],
+      "label": "Légumes"
+    },
+    {
+      "id": "6d4b37d0-c608-438c-b3a9-50d27acd02f9",
+      "name": "papaye verte",
+      "pluralName": "papayes vertes",
+      "description": "Papaye non mûre, croquante; râpée en salade.",
+      "aliases": [
+        {
+          "name": "green papaya"
         }
       ],
       "label": "Légumes"

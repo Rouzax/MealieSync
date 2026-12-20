@@ -145,6 +145,24 @@
       "label": "Poissons et fruits de mer"
     },
     {
+      "id": "74bf71ac-d7ca-4711-a3ad-bea7aea5f341",
+      "name": "crevette [séchée]",
+      "pluralName": "crevettes [séchées]",
+      "description": "Petite crevette séchée; condiment salé pour salades et sautés.",
+      "aliases": [
+        {
+          "name": "crevette séchée"
+        },
+        {
+          "name": "crevettes séchées"
+        },
+        {
+          "name": "dried shrimp"
+        }
+      ],
+      "label": "Poissons et fruits de mer"
+    },
+    {
       "id": "2412773f-f3fd-4f56-9eb5-5245083a45b0",
       "name": "crevette tigrée",
       "pluralName": "crevettes tigrées",

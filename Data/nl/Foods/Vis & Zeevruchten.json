@@ -78,6 +78,24 @@
       "label": "Vis & Zeevruchten"
     },
     {
+      "id": "74bf71ac-d7ca-4711-a3ad-bea7aea5f341",
+      "name": "garnaal [gedroogd]",
+      "pluralName": "garnalen [gedroogd]",
+      "description": "Kleine gedroogde garnaal; zoute smaakmaker in salades en roerbak.",
+      "aliases": [
+        {
+          "name": "gedroogde garnaal"
+        },
+        {
+          "name": "gedroogde garnalen"
+        },
+        {
+          "name": "dried shrimp"
+        }
+      ],
+      "label": "Vis & Zeevruchten"
+    },
+    {
       "id": "bd199e96-a367-4a1a-9af4-cf2301c69367",
       "name": "gerookte forel",
       "pluralName": "gerookte forel",

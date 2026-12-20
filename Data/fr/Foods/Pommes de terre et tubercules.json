@@ -154,6 +154,21 @@
       "label": "Pommes de terre et tubercules"
     },
     {
+      "id": "2930519e-9b66-4d9c-99bd-28b1559b26df",
+      "name": "daikon [mariné]",
+      "pluralName": "daikons [marinés]",
+      "description": "Daikon mariné, doux ou salé; haché dans le pad thaï.",
+      "aliases": [
+        {
+          "name": "daikon mariné"
+        },
+        {
+          "name": "preserved radish"
+        }
+      ],
+      "label": "Pommes de terre et tubercules"
+    },
+    {
       "id": "9e7d7748-78ec-4df5-b150-e913fdbd1260",
       "name": "frites",
       "pluralName": "frites",

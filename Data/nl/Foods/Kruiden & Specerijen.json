@@ -1099,6 +1099,24 @@
       "label": "Kruiden & Specerijen"
     },
     {
+      "id": "8f62208d-599b-4bca-b40c-1e4475a8a972",
+      "name": "krachai",
+      "pluralName": "krachai",
+      "description": "Aromatische wortel, familie van gember; in Thaise currypasta en vis.",
+      "aliases": [
+        {
+          "name": "vingerwortel"
+        },
+        {
+          "name": "fingerroot"
+        },
+        {
+          "name": "grachai"
+        }
+      ],
+      "label": "Kruiden & Specerijen"
+    },
+    {
       "id": "00055bb2-9ad7-44c2-aa29-43a1c3c998e2",
       "name": "kruidenzout",
       "pluralName": "kruidenzout",

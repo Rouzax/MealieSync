@@ -28,6 +28,24 @@
       "label": "Herbes fraîches"
     },
     {
+      "id": "978d606f-933a-44e4-bc4a-2d82abf19af8",
+      "name": "basilic sacré [frais]",
+      "pluralName": "basilic sacré [frais]",
+      "description": "Basilic thaï poivré; dans les sautés comme le pad kra pao.",
+      "aliases": [
+        {
+          "name": "basilic sacré frais"
+        },
+        {
+          "name": "holy basil"
+        },
+        {
+          "name": "tulsi"
+        }
+      ],
+      "label": "Herbes fraîches"
+    },
+    {
       "id": "a036a2df-fb19-4e07-a2ac-f8a6934c2b6c",
       "name": "basilic thaï [frais]",
       "pluralName": "basilic thaï [frais]",
@@ -95,6 +113,24 @@
       "aliases": [
         {
           "name": "ciboulette fraîche"
+        }
+      ],
+      "label": "Herbes fraîches"
+    },
+    {
+      "id": "e3095391-1081-44a7-9674-3de568dd1631",
+      "name": "ciboulette chinoise [fraîche]",
+      "pluralName": "ciboulette chinoise [fraîche]",
+      "description": "Ciboulette au goût d'ail; dans sautés, nouilles et raviolis.",
+      "aliases": [
+        {
+          "name": "ciboulette chinoise fraîche"
+        },
+        {
+          "name": "ciboule de Chine"
+        },
+        {
+          "name": "garlic chives"
         }
       ],
       "label": "Herbes fraîches"

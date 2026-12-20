@@ -883,6 +883,24 @@
         }
       ],
       "label": "Légumineuses"
+    },
+    {
+      "id": "8409e2f6-d5e4-4dd8-b018-b01b5ee4c742",
+      "name": "urad dal",
+      "pluralName": "urad dal",
+      "description": "Légumineuse noire, entière ou cassée; pour dal crémeux.",
+      "aliases": [
+        {
+          "name": "haricot urd"
+        },
+        {
+          "name": "haricots urd"
+        },
+        {
+          "name": "black gram"
+        }
+      ],
+      "label": "Légumineuses"
     }
   ]
 }

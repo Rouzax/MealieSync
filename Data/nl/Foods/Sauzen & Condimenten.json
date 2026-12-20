@@ -937,6 +937,21 @@
       "label": "Sauzen & Condimenten"
     },
     {
+      "id": "6a2833a8-d381-4fda-952c-8ba6bdcc79a3",
+      "name": "thaise chilipasta",
+      "pluralName": "thaise chilipasta",
+      "description": "Zoete, geroosterde chilipasta; in tom yum en roerbakgerechten.",
+      "aliases": [
+        {
+          "name": "nam prik pao"
+        },
+        {
+          "name": "thai chili paste"
+        }
+      ],
+      "label": "Sauzen & Condimenten"
+    },
+    {
       "id": "6bd9f4ab-a70c-4780-a97d-22ec148447d1",
       "name": "thousand island dressing",
       "pluralName": "thousand island dressing",

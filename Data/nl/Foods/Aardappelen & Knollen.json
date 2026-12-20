@@ -162,6 +162,24 @@
       "label": "Aardappelen & Knollen"
     },
     {
+      "id": "2930519e-9b66-4d9c-99bd-28b1559b26df",
+      "name": "daikon [ingelegd]",
+      "pluralName": "daikon [ingelegd]",
+      "description": "Zoet of zout ingelegde daikon; fijngehakt in pad thai.",
+      "aliases": [
+        {
+          "name": "ingelegde daikon"
+        },
+        {
+          "name": "daikon ingelegd"
+        },
+        {
+          "name": "preserved radish"
+        }
+      ],
+      "label": "Aardappelen & Knollen"
+    },
+    {
       "id": "9e7d7748-78ec-4df5-b150-e913fdbd1260",
       "name": "friet",
       "pluralName": "frieten",
