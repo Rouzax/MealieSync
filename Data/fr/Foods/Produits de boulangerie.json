@@ -101,6 +101,18 @@
       "label": "Produits de boulangerie"
     },
     {
+      "id": "5c9610f6-6a34-4ca9-9742-8a9eb09d2ae5",
+      "name": "crème au beurre",
+      "pluralName": "crèmes au beurre",
+      "description": "Crème légère au beurre et au sucre; pour garnir les gâteaux.",
+      "aliases": [
+        {
+          "name": "buttercream"
+        }
+      ],
+      "label": "Produits de boulangerie"
+    },
+    {
       "id": "020999e2-3a0a-49b2-92c7-b4a46de09a3d",
       "name": "crème de tartre",
       "pluralName": "crème de tartre",
@@ -117,6 +129,18 @@
         },
         {
           "name": "wijnsteenpoeder"
+        }
+      ],
+      "label": "Produits de boulangerie"
+    },
+    {
+      "id": "79be3dc8-d35c-46ef-b3c8-4dd47c308dbf",
+      "name": "crème pâtissière",
+      "pluralName": "crèmes pâtissières",
+      "description": "Crème épaisse à la vanille, aux œufs; pour garnir les gâteaux.",
+      "aliases": [
+        {
+          "name": "pastry cream"
         }
       ],
       "label": "Produits de boulangerie"
@@ -480,6 +504,18 @@
       "label": "Produits de boulangerie"
     },
     {
+      "id": "00161987-4d2b-4829-b447-66229b8c8450",
+      "name": "glaçage au fromage frais",
+      "pluralName": "glaçages au fromage frais",
+      "description": "Crème au fromage frais et au sucre; sur carrot cake et cupcakes.",
+      "aliases": [
+        {
+          "name": "cream cheese frosting"
+        }
+      ],
+      "label": "Produits de boulangerie"
+    },
+    {
       "id": "d48d883b-347f-49d0-b0ac-30a1de1bc4f0",
       "name": "glucose",
       "pluralName": "glucose",
@@ -691,6 +727,14 @@
           "name": "pâte d’amandes"
         }
       ],
+      "label": "Produits de boulangerie"
+    },
+    {
+      "id": "e2841af6-e537-4749-9512-bf32cc248d99",
+      "name": "pâte sablée",
+      "pluralName": "pâtes sablées",
+      "description": "Pâte friable au beurre et au sucre; pour tartes et biscuits.",
+      "aliases": [],
       "label": "Produits de boulangerie"
     },
     {

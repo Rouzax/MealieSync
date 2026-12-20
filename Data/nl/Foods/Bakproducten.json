@@ -81,6 +81,21 @@
       "label": "Bakproducten"
     },
     {
+      "id": "79be3dc8-d35c-46ef-b3c8-4dd47c308dbf",
+      "name": "banketbakkersroom",
+      "pluralName": "banketbakkersroom",
+      "description": "Dikke vanilleroom met ei en melk; als vulling van taart en gebak.",
+      "aliases": [
+        {
+          "name": "crème pâtissière"
+        },
+        {
+          "name": "pastry cream"
+        }
+      ],
+      "label": "Bakproducten"
+    },
+    {
       "id": "998a9492-4db4-467a-b940-465c0086631b",
       "name": "basterdsuiker",
       "pluralName": "basterdsuiker",
@@ -126,6 +141,21 @@
       "pluralName": "boekweitmeel",
       "description": "Meel van boekweit; nootachtig, glutenvrij, voor pannenkoeken en blini's.",
       "aliases": [],
+      "label": "Bakproducten"
+    },
+    {
+      "id": "5c9610f6-6a34-4ca9-9742-8a9eb09d2ae5",
+      "name": "botercrème",
+      "pluralName": "botercrème",
+      "description": "Luchtige crème van boter en suiker; als vulling of versiering van taart.",
+      "aliases": [
+        {
+          "name": "vanille botercrème"
+        },
+        {
+          "name": "buttercream"
+        }
+      ],
       "label": "Bakproducten"
     },
     {
@@ -201,6 +231,21 @@
       "pluralName": "citroenzuur",
       "description": "Smaakstof en conserveermiddel; zorgt voor zure smaak in gebak en snoep.",
       "aliases": [],
+      "label": "Bakproducten"
+    },
+    {
+      "id": "00161987-4d2b-4829-b447-66229b8c8450",
+      "name": "cream cheese frosting",
+      "pluralName": "cream cheese frosting",
+      "description": "Romige crème van roomkaas en suiker; op carrot cake en cupcakes.",
+      "aliases": [
+        {
+          "name": "roomkaasfrosting"
+        },
+        {
+          "name": "roomkaas frosting"
+        }
+      ],
       "label": "Bakproducten"
     },
     {
@@ -1047,6 +1092,18 @@
       "pluralName": "witte basterdsuiker",
       "description": "Fijne witte suiker met stroop; vochtig, voor koek.",
       "aliases": [],
+      "label": "Bakproducten"
+    },
+    {
+      "id": "e2841af6-e537-4749-9512-bf32cc248d99",
+      "name": "zandtaartdeeg",
+      "pluralName": "zandtaartdeeg",
+      "description": "Bros deeg van bloem, boter en suiker; voor taartbodems en koekjes.",
+      "aliases": [
+        {
+          "name": "zanddeeg"
+        }
+      ],
       "label": "Bakproducten"
     },
     {

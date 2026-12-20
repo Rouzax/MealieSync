@@ -51,6 +51,24 @@
       "label": "Confiseries"
     },
     {
+      "id": "a0f08e9d-1e23-47f6-88c2-b77c03264974",
+      "name": "bonbon",
+      "pluralName": "bonbons",
+      "description": "Petite confiserie sucrée; à offrir ou pour décorer un gâteau.",
+      "aliases": [
+        {
+          "name": "friandise"
+        },
+        {
+          "name": "friandises"
+        },
+        {
+          "name": "candy"
+        }
+      ],
+      "label": "Confiseries"
+    },
+    {
       "id": "73b14605-368f-4bbc-b262-77003a60f64b",
       "name": "caramel",
       "pluralName": "caramel",

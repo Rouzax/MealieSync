@@ -109,6 +109,21 @@
       "label": "Brood & Gebak"
     },
     {
+      "id": "7f667ed8-39fb-45b4-837a-7bf38bb3fa7e",
+      "name": "croissantdeeg",
+      "pluralName": "croissantdeeg",
+      "description": "Kant-en-klaar gerezen bladerdeeg, vaak uit blik; voor croissants en hapjes.",
+      "aliases": [
+        {
+          "name": "croissant deeg"
+        },
+        {
+          "name": "croissant dough"
+        }
+      ],
+      "label": "Brood & Gebak"
+    },
+    {
       "id": "1ebd0bdc-5f3b-4bc0-8aec-33a6e7cdce0f",
       "name": "crouton",
       "pluralName": "croutons",

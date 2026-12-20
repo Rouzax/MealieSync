@@ -596,6 +596,24 @@
       "label": "Zoetwaren"
     },
     {
+      "id": "a0f08e9d-1e23-47f6-88c2-b77c03264974",
+      "name": "snoep",
+      "pluralName": "snoepjes",
+      "description": "Zoete lekkernij in allerlei soorten; als traktatie of taartversiering.",
+      "aliases": [
+        {
+          "name": "snoepje"
+        },
+        {
+          "name": "snoepgoed"
+        },
+        {
+          "name": "candy"
+        }
+      ],
+      "label": "Zoetwaren"
+    },
+    {
       "id": "b9831f9f-03a9-43dd-bdc2-c9f32f75a1e5",
       "name": "speculoos",
       "pluralName": "speculoos",
