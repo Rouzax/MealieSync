@@ -196,17 +196,10 @@
     },
     {
       "id": "4c711011-1c27-4e20-bfac-e30bf003312f",
-      "name": "crème",
-      "pluralName": "crème",
+      "name": "crème à fouetter",
+      "pluralName": "crème à fouetter",
       "description": "Crème riche en matières grasses; pour fouetter ou préparer des sauces.",
-      "aliases": [
-        {
-          "name": "crème à fouetter"
-        },
-        {
-          "name": "cream"
-        }
-      ],
+      "aliases": [],
       "label": "Produits laitiers"
     },
     {

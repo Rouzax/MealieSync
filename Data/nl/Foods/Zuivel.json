@@ -416,21 +416,6 @@
       "label": "Zuivel"
     },
     {
-      "id": "4c711011-1c27-4e20-bfac-e30bf003312f",
-      "name": "room",
-      "pluralName": "room",
-      "description": "Vette melkroom; voor kloppen of sauzen.",
-      "aliases": [
-        {
-          "name": "slagroom"
-        },
-        {
-          "name": "cream"
-        }
-      ],
-      "label": "Zuivel"
-    },
-    {
       "id": "01e3a6b3-d382-4689-b324-c0aa7f8ccd03",
       "name": "roomboter",
       "pluralName": "roomboter",
@@ -478,6 +463,24 @@
       "pluralName": "skyr",
       "description": "IJslandse zuivel; dik en eiwitrijk.",
       "aliases": [],
+      "label": "Zuivel"
+    },
+    {
+      "id": "4c711011-1c27-4e20-bfac-e30bf003312f",
+      "name": "slagroom",
+      "pluralName": "slagroom",
+      "description": "Volle, klopbare room; voor desserts en sauzen.",
+      "aliases": [
+        {
+          "name": "verse slagroom"
+        },
+        {
+          "name": "heavy cream"
+        },
+        {
+          "name": "whipping cream"
+        }
+      ],
       "label": "Zuivel"
     },
     {
