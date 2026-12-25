@@ -27,6 +27,9 @@ theme:
     - search.highlight
     - content.code.copy
 
+extra_javascript:
+  - javascripts/analytics.js
+
 # Renders a small icon row in the footer of every page. Icon names resolve
 # against the sets mkdocs-material bundles under templates/.icons.
 extra:
